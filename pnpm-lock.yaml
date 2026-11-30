@@ -185,20 +185,20 @@ importers:
         specifier: ^2.119.2
         version: 2.119.2
       '@types/react':
-        specifier: ^19.3.0
-        version: 19.3.0
+        specifier: ^19.3.3
+        version: 19.3.3
       '@types/react-dom':
         specifier: ^19.3.0
-        version: 19.3.0(@types/react@19.3.0)
+        version: 19.3.0(@types/react@19.3.3)
       '@upstash/redis':
-        specifier: ^1.41.0
-        version: 1.41.0
+        specifier: ^1.41.1
+        version: 1.41.1
       '@vercel/analytics':
         specifier: ^2.0.1
-        version: 2.0.1(next@16.4.6(@babel/core@7.26.0(supports-color@8.1.1))(@playwright/test@1.65.1)(@types/node@20.17.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(react@19.3.1)(vue-router@4.6.4(vue@3.5.44(typescript@5.7.2)))(vue@3.5.44(typescript@5.7.2))
+        version: 2.0.1(next@16.4.6(@babel/core@7.26.0(supports-color@8.1.1))(@playwright/test@1.65.1)(@types/node@20.17.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(react@19.3.1)(vue-router@4.6.4(vue@3.5.44(typescript@5.7.2)))(vue@3.5.44(typescript@5.7.2))
       '@vercel/speed-insights':
-        specifier: ^2.1.0
-        version: 2.1.0(next@16.4.6(@babel/core@7.26.0(supports-color@8.1.1))(@playwright/test@1.65.1)(@types/node@20.17.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(react@19.3.1)(vue-router@4.6.4(vue@3.5.44(typescript@5.7.2)))(vue@3.5.44(typescript@5.7.2))
+        specifier: ^2.1.1
+        version: 2.1.1(next@16.4.6(@babel/core@7.26.0(supports-color@8.1.1))(@playwright/test@1.65.1)(@types/node@20.17.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(react@19.3.1)(vue-router@4.6.4(vue@3.5.44(typescript@5.7.2)))(vue@3.5.44(typescript@5.7.2))
       ahooks:
         specifier: ^3.11.0
         version: 3.11.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
@@ -242,8 +242,8 @@ importers:
         specifier: ^5.7.0
         version: 5.7.0(react@19.3.1)
       react-virtuoso:
-        specifier: ^4.18.23
-        version: 4.18.23(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^4.18.24
+        version: 4.18.24(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       yaml:
         specifier: ^2.9.1
         version: 2.9.1
@@ -2642,8 +2642,8 @@ packages:
     peerDependencies:
       '@types/react': ^19.3.0
 
-  '@types/react@19.3.0':
-    resolution: {integrity: sha512-N0rFCuH9YoxG9/m61l9MfpJKfmLOVU0em7ipIz6TRgSSkvReLB9vL85GB+yr8Bs5leqpvg96JSwF4ZS1s4viQg==}
+  '@types/react@19.3.3':
+    resolution: {integrity: sha512-K8uWpJc4teiuOPdiP1umjeA9rGMgVPiXuoL66fcS1QlwBT1WMqY8PORmub9FadopIs+RCW6siYEs7Lpq+vDlog==}
 
   '@types/resolve@1.20.2':
     resolution: {integrity: sha512-60BCwRFOZCQhDncwQdxxeOEEkbc5dIMccYLwbxsS4TUNeVECQ/pBJ0j09mrHOl/JJvpRPGwO9SvE4nR2Nb/a4Q==}
@@ -2782,8 +2782,8 @@ packages:
     peerDependencies:
       vue: '>=3.5.18'
 
-  '@upstash/redis@1.41.0':
-    resolution: {integrity: sha512-TIu9C1B0ToXQLXt2M1LQuGZ6nkMjOZPIdJyU0GGWKZToa/MvJF8x2IRDOPMIAw2BLGXGhi1aZr5AnhlXu4YLXg==}
+  '@upstash/redis@1.41.1':
+    resolution: {integrity: sha512-HT5ixMRbylOM058GETYbh1DKV0Q5qL5bRf7YpOzpp3VR2YZNoYqsWznPvFWNFQEBTPcGANWoCDvA1+M2f6ub4w==}
 
   '@vercel/analytics@2.0.1':
     resolution: {integrity: sha512-MTQG6V9qQrt1tsDeF+2Uoo5aPjqbVPys1xvnIftXSJYG2SrwXRHnqEvVoYID7BTruDz4lCd2Z7rM1BdkUehk2g==}
@@ -2837,8 +2837,8 @@ packages:
     resolution: {integrity: sha512-UycprH3T6n3jH0k44NHMa7pnFHGu/N05MjojYr+Mc6I7obkoLIJujSWwin1pCvdy/eOxrI/l3uDLQsmcrOb4ug==}
     engines: {node: '>= 20'}
 
-  '@vercel/speed-insights@2.1.0':
-    resolution: {integrity: sha512-tkDiIEjjmlwPpTFnOK14hBhsRLMo5yoCeK2Er3AHWlL7WTzHgFSyItps3TOW0HukErUlYlaUeHiVLCyfiE4WAA==}
+  '@vercel/speed-insights@2.1.1':
+    resolution: {integrity: sha512-gaaFVQ4Rv5IfuGU5qpvN1h+A+XvezAJZOMHAziapyWqLPzq3dmS+hUNeuAJcD55zUYAfrJIMTbSh39+xElp0+Q==}
     peerDependencies:
       '@sveltejs/kit': ^1 || ^2 || ^3 || ^3.0.0-next.0
       next: '>= 13'
@@ -2846,7 +2846,7 @@ packages:
       react: ^18 || ^19 || ^19.0.0-rc
       svelte: '>= 4'
       vue: ^3
-      vue-router: ^4
+      vue-router: ^4 || ^5
     peerDependenciesMeta:
       '@sveltejs/kit':
         optional: true
@@ -6605,8 +6605,8 @@ packages:
   react-is@18.3.1:
     resolution: {integrity: sha512-/LLMVyas0ljjAtoYiPqYiL8VWXzUUdThrmU5+n20DZv+a+ClRoevUzw5JxU+Ieh5/c87ytoTBV9G1FiKfNJdmg==}
 
-  react-virtuoso@4.18.23:
-    resolution: {integrity: sha512-J/FpyeLUbU6uEXiMsTKjlJaSMqpjxPCanjSYRxFKobLhP73Wo4gloFldDD7osmFUEv2VMF8Ki/YScofwa3ymyw==}
+  react-virtuoso@4.18.24:
+    resolution: {integrity: sha512-vZsE3qrSrDMkGCv/xoFR0HvkdAYP7WFlZHRH9+uELwtSDM4PLNrPefusgEW7MepcHmwYnrHCdMth2EuJXI/0KA==}
     peerDependencies:
       react: '>=16 || >=17 || >= 18 || >= 19'
       react-dom: '>=16 || >=17 || >= 18 || >=19'
@@ -9511,7 +9511,7 @@ snapshots:
       semver: 7.8.5
     optional: true
 
-  '@nuxt/devtools@3.4.4(@nuxt/schema@4.3.1)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(unplugin@3.7.0(esbuild@0.28.2)(rollup@4.67.4)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3)))(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.44(typescript@5.7.2))':
+  '@nuxt/devtools@3.4.4(@nuxt/schema@4.3.1)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(unplugin@3.7.0(esbuild@0.28.2)(rollup@4.67.4)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3)))(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.44(typescript@5.7.2))':
     dependencies:
       '@nuxt/devtools-kit': 3.4.4(@nuxt/schema@4.3.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(unplugin@3.7.0(esbuild@0.28.2)(rollup@4.67.4)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3)))(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))
       '@nuxt/devtools-wizard': 3.4.4
@@ -9541,7 +9541,7 @@ snapshots:
       structured-clone-es: 2.0.1
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
-      unstorage: 1.17.6(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(db0@0.3.4(@libsql/client@0.18.0))(ioredis@5.11.1(supports-color@8.1.1))
+      unstorage: 1.17.6(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(db0@0.3.4(@libsql/client@0.18.0))(ioredis@5.11.1(supports-color@8.1.1))
       vite: 7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1)
       vite-plugin-inspect: 11.4.1(@nuxt/kit@4.6.3(@nuxt/schema@4.3.1)(confbox@0.3.2)(dotenv@17.4.2)(giget@3.3.1)(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(unplugin@3.7.0(esbuild@0.28.2)(rollup@4.67.4)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))))(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))
       vite-plugin-vue-tracer: 1.7.0(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.44(typescript@5.7.2))
@@ -9641,7 +9641,7 @@ snapshots:
       - unplugin
     optional: true
 
-  '@nuxt/nitro-server@4.3.1(90cd77440f0f4e589dfeee48ef4b2955)':
+  '@nuxt/nitro-server@4.3.1(eb546dc6d54a37cfe4c11ab300ba6772)':
     dependencies:
       '@nuxt/devalue': 2.0.2
       '@nuxt/kit': 4.3.1(magicast@0.5.5)
@@ -9658,8 +9658,8 @@ snapshots:
       impound: 1.2.1(esbuild@0.28.2)(rollup@4.67.4)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))
       klona: 2.0.6
       mocked-exports: 0.1.1
-      nitropack: 2.13.5(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(srvx@0.11.22)(supports-color@8.1.1)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))
-      nuxt: 4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1)
+      nitropack: 2.13.5(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(srvx@0.11.22)(supports-color@8.1.1)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))
+      nuxt: 4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1)
       ohash: 2.0.12
       pathe: 2.0.3
       pkg-types: 2.4.0
@@ -9667,7 +9667,7 @@ snapshots:
       std-env: 3.10.0
       ufo: 1.6.4
       unctx: 2.5.0
-      unstorage: 1.17.6(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(db0@0.3.4(@libsql/client@0.18.0))(ioredis@5.11.1(supports-color@8.1.1))
+      unstorage: 1.17.6(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(db0@0.3.4(@libsql/client@0.18.0))(ioredis@5.11.1(supports-color@8.1.1))
       vue: 3.5.44(typescript@5.7.2)
       vue-bundle-renderer: 2.4.0
       vue-devtools-stub: 0.1.0
@@ -9738,7 +9738,7 @@ snapshots:
       std-env: 4.3.0
     optional: true
 
-  '@nuxt/vite-builder@4.3.1(@types/node@20.17.12)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(magicast@0.5.5)(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(optionator@0.9.4)(rollup@4.67.4)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vue@3.5.44(typescript@5.7.2))(yaml@2.9.1)':
+  '@nuxt/vite-builder@4.3.1(@types/node@20.17.12)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(magicast@0.5.5)(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(optionator@0.9.4)(rollup@4.67.4)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vue@3.5.44(typescript@5.7.2))(yaml@2.9.1)':
     dependencies:
       '@nuxt/kit': 4.3.1(magicast@0.5.5)
       '@rollup/plugin-replace': 6.0.3(rollup@4.67.4)
@@ -9757,7 +9757,7 @@ snapshots:
       magic-string: 0.30.21
       mlly: 1.8.2
       mocked-exports: 0.1.1
-      nuxt: 4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1)
+      nuxt: 4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1)
       pathe: 2.0.3
       pkg-types: 2.4.0
       postcss: 8.5.33
@@ -10417,11 +10417,11 @@ snapshots:
 
   '@types/prismjs@1.26.6': {}
 
-  '@types/react-dom@19.3.0(@types/react@19.3.0)':
+  '@types/react-dom@19.3.0(@types/react@19.3.3)':
     dependencies:
-      '@types/react': 19.3.0
+      '@types/react': 19.3.3
 
-  '@types/react@19.3.0':
+  '@types/react@19.3.3':
     dependencies:
       csstype: 3.2.3
 
@@ -10619,14 +10619,14 @@ snapshots:
       vue: 3.5.44(typescript@5.7.2)
     optional: true
 
-  '@upstash/redis@1.41.0':
+  '@upstash/redis@1.41.1':
     dependencies:
       uncrypto: 0.1.3
 
-  '@vercel/analytics@2.0.1(next@16.4.6(@babel/core@7.26.0(supports-color@8.1.1))(@playwright/test@1.65.1)(@types/node@20.17.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(react@19.3.1)(vue-router@4.6.4(vue@3.5.44(typescript@5.7.2)))(vue@3.5.44(typescript@5.7.2))':
+  '@vercel/analytics@2.0.1(next@16.4.6(@babel/core@7.26.0(supports-color@8.1.1))(@playwright/test@1.65.1)(@types/node@20.17.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(react@19.3.1)(vue-router@4.6.4(vue@3.5.44(typescript@5.7.2)))(vue@3.5.44(typescript@5.7.2))':
     optionalDependencies:
       next: 16.4.6(@babel/core@7.26.0(supports-color@8.1.1))(@playwright/test@1.65.1)(@types/node@20.17.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      nuxt: 4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1)
+      nuxt: 4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1)
       react: 19.3.1
       vue: 3.5.44(typescript@5.7.2)
       vue-router: 4.6.4(vue@3.5.44(typescript@5.7.2))
@@ -10638,7 +10638,7 @@ snapshots:
 
   '@vercel/kv@3.0.0':
     dependencies:
-      '@upstash/redis': 1.41.0
+      '@upstash/redis': 1.41.1
     optional: true
 
   '@vercel/nft@1.11.0(rollup@4.67.4)(supports-color@8.1.1)':
@@ -10664,10 +10664,10 @@ snapshots:
   '@vercel/oidc@3.2.0':
     optional: true
 
-  '@vercel/speed-insights@2.1.0(next@16.4.6(@babel/core@7.26.0(supports-color@8.1.1))(@playwright/test@1.65.1)(@types/node@20.17.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(react@19.3.1)(vue-router@4.6.4(vue@3.5.44(typescript@5.7.2)))(vue@3.5.44(typescript@5.7.2))':
+  '@vercel/speed-insights@2.1.1(next@16.4.6(@babel/core@7.26.0(supports-color@8.1.1))(@playwright/test@1.65.1)(@types/node@20.17.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1))(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(react@19.3.1)(vue-router@4.6.4(vue@3.5.44(typescript@5.7.2)))(vue@3.5.44(typescript@5.7.2))':
     optionalDependencies:
       next: 16.4.6(@babel/core@7.26.0(supports-color@8.1.1))(@playwright/test@1.65.1)(@types/node@20.17.12)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      nuxt: 4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1)
+      nuxt: 4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1)
       react: 19.3.1
       vue: 3.5.44(typescript@5.7.2)
       vue-router: 4.6.4(vue@3.5.44(typescript@5.7.2))
@@ -14492,7 +14492,7 @@ snapshots:
       - '@types/node'
       - babel-plugin-macros
 
-  nitropack@2.13.5(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(srvx@0.11.22)(supports-color@8.1.1)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3)):
+  nitropack@2.13.5(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(srvx@0.11.22)(supports-color@8.1.1)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3)):
     dependencies:
       '@cloudflare/kv-asset-handler': 0.4.2
       '@rollup/plugin-alias': 6.0.1(rollup@4.67.4)
@@ -14559,7 +14559,7 @@ snapshots:
       unenv: 2.0.0-rc.24
       unimport: 6.5.0(esbuild@0.28.2)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(rollup@4.67.4)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))
       unplugin-utils: 0.3.2
-      unstorage: 1.17.6(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(db0@0.3.4(@libsql/client@0.18.0))(ioredis@5.11.1(supports-color@8.1.1))
+      unstorage: 1.17.6(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(db0@0.3.4(@libsql/client@0.18.0))(ioredis@5.11.1(supports-color@8.1.1))
       untyped: 2.0.0
       unwasm: 0.5.3
       youch: 4.1.1
@@ -14674,16 +14674,16 @@ snapshots:
     dependencies:
       boolbase: 1.0.0
 
-  nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1):
+  nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1):
     dependencies:
       '@dxup/nuxt': 0.3.2(magicast@0.5.5)
       '@nuxt/cli': 3.37.0(@nuxt/schema@4.3.1)(@parcel/watcher@2.5.6)(cac@6.7.14)(magicast@0.5.5)(supports-color@8.1.1)
-      '@nuxt/devtools': 3.4.4(@nuxt/schema@4.3.1)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(unplugin@3.7.0(esbuild@0.28.2)(rollup@4.67.4)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3)))(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.44(typescript@5.7.2))
+      '@nuxt/devtools': 3.4.4(@nuxt/schema@4.3.1)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(jiti@2.7.0)(magic-string@0.30.21)(mlly@1.8.2)(oxc-parser@0.112.0(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3))(unplugin@3.7.0(esbuild@0.28.2)(rollup@4.67.4)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3)))(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(vue@3.5.44(typescript@5.7.2))
       '@nuxt/kit': 4.3.1(magicast@0.5.5)
-      '@nuxt/nitro-server': 4.3.1(90cd77440f0f4e589dfeee48ef4b2955)
+      '@nuxt/nitro-server': 4.3.1(eb546dc6d54a37cfe4c11ab300ba6772)
       '@nuxt/schema': 4.3.1
       '@nuxt/telemetry': 2.9.1(@nuxt/kit@4.3.1(magicast@0.5.5))
-      '@nuxt/vite-builder': 4.3.1(@types/node@20.17.12)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(magicast@0.5.5)(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(optionator@0.9.4)(rollup@4.67.4)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vue@3.5.44(typescript@5.7.2))(yaml@2.9.1)
+      '@nuxt/vite-builder': 4.3.1(@types/node@20.17.12)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(magicast@0.5.5)(nuxt@4.3.1(@emnapi/core@1.8.1)(@emnapi/runtime@1.11.3)(@libsql/client@0.18.0)(@parcel/watcher@2.5.6)(@types/node@20.17.12)(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(@vue/compiler-sfc@3.5.44)(cac@6.7.14)(confbox@0.3.2)(db0@0.3.4(@libsql/client@0.18.0))(dotenv@17.4.2)(esbuild@0.28.2)(eslint@9.17.0(jiti@2.4.2)(supports-color@8.1.1))(giget@3.3.1)(ioredis@5.11.1(supports-color@8.1.1))(magicast@0.5.5)(optionator@0.9.4)(rollup@4.67.4)(srvx@0.11.22)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vite@7.3.7(@types/node@20.17.12)(jiti@2.4.2)(terser@5.51.2)(yaml@2.9.1))(webpack@5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3))(yaml@2.9.1))(optionator@0.9.4)(rollup@4.67.4)(supports-color@8.1.1)(terser@5.51.2)(typescript@5.7.2)(vue@3.5.44(typescript@5.7.2))(yaml@2.9.1)
       '@unhead/vue': 2.1.17(vue@3.5.44(typescript@5.7.2))
       '@vue/shared': 3.5.44
       c12: 3.3.4(magicast@0.5.5)
@@ -15512,7 +15512,7 @@ snapshots:
 
   react-is@18.3.1: {}
 
-  react-virtuoso@4.18.23(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
+  react-virtuoso@4.18.24(react-dom@19.3.1(react@19.3.1))(react@19.3.1):
     dependencies:
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
@@ -16747,7 +16747,7 @@ snapshots:
       webpack: 5.105.4(cssnano@7.1.9(postcss@8.5.33))(csso@5.0.5)(esbuild@0.28.2)(postcss@8.5.33)(uglify-js@3.19.3)
     optional: true
 
-  unstorage@1.17.6(@upstash/redis@1.41.0)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(db0@0.3.4(@libsql/client@0.18.0))(ioredis@5.11.1(supports-color@8.1.1)):
+  unstorage@1.17.6(@upstash/redis@1.41.1)(@vercel/functions@3.4.3)(@vercel/kv@3.0.0)(db0@0.3.4(@libsql/client@0.18.0))(ioredis@5.11.1(supports-color@8.1.1)):
     dependencies:
       anymatch: 3.1.3
       chokidar: 5.0.0
@@ -16758,7 +16758,7 @@ snapshots:
       ofetch: 1.5.1
       ufo: 1.6.4
     optionalDependencies:
-      '@upstash/redis': 1.41.0
+      '@upstash/redis': 1.41.1
       '@vercel/functions': 3.4.3
       '@vercel/kv': 3.0.0
       db0: 0.3.4(@libsql/client@0.18.0)
